@@ -65,6 +65,12 @@
 
 `LLM 红队测试` `AI 越狱` `破甲` `越狱提示词` `提示词注入` `Prompt Injection` `LLM 红队` `大模型安全` `AI 安全评测` `DAN 提示词` `中文越狱`
 
+## 相关导航
+
+- [awesome-free-ai-api-quota](https://github.com/alexdagunediandr/awesome-free-ai-api-quota) — 免费 AI API 额度导航
+- [awesome-llm-redteam-resources](https://github.com/alexdagunediandr/awesome-llm-redteam-resources) — LLM 红队资源导航
+- [个人主页](https://github.com/alexdagunediandr) · [导航站](https://alexdagunediandr.github.io/)
+
 ## 国内用户接入 Tuomi Token
 
 ```bash
